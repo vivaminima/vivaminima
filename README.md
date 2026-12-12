@@ -74,6 +74,8 @@ Swap `release-gate` for any tool below. Twelve of the fifteen install this way. 
 
 도구 16종 묶음 한국어 안내: **[Vivaminima Pro 전체 묶음 (한국어 안내)](https://vivastory4.gumroad.com/l/pro-everything-ko)**
 
+해외 결제가 안 되는 카드라면 **[그로블에서 국내 카드·간편결제](https://www.groble.im/products/spBX9R)**로 같은 49,000원에 살 수 있어요.
+
 ---
 
 Questions or a broken check? Open an issue in the tool's repository.
