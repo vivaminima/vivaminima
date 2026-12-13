@@ -2,6 +2,8 @@
 
 🇰🇷 **한국어 안내는 아래 ↓ [한국어로 보기](#한국어)**
 
+**Last day: 15% off everything until tonight, Dec 13, 23:59 KST (6:59 AM PST).** [Vivaminima Pro - Everything: $49 → $41.65](https://vivastory4.gumroad.com/l/pro-everything/COMEBACK15?utm_source=github&utm_medium=profile&utm_campaign=comeback15). The code is already on the link.
+
 **AI coding session heavy before you type a word?** Our AI windows re-read **6.5 million tokens** of instructions in 19 days, at every new session and after every compaction. **4.3 million** of it came before the first question (estimate, our own 12 projects, Oct 29 – Nov 16). In one project a single `@import` line loaded 46,816 tokens per session; we halved it and kept all 40 rules.
 
 Measure yours free with [context-file-audit](https://github.com/vivaminima/context-file-audit). All 16 Pro tools in one download: **[Vivaminima Pro - Everything](https://vivastory4.gumroad.com/l/pro-everything?utm_source=github&utm_medium=profile&utm_campaign=pro-everything)** ($49; the 13 sold alone add up to $287).
@@ -51,6 +53,8 @@ Swap `release-gate` for any tool below. Twelve of the fifteen install this way. 
 </table>
 
 ## 한국어
+
+**오늘(12월 13일) 밤 11시 59분까지 전 상품 15% 할인이에요.** [Vivaminima Pro 전체 묶음 ₩49,000 → ₩41,650](https://vivastory4.gumroad.com/l/pro-everything-ko/COMEBACK15?utm_source=github&utm_medium=profile&utm_campaign=comeback15&utm_content=ko) 링크에 할인이 이미 들어가 있어요.
 
 **Claude Code 창을 열 때마다, 첫 질문 전에 지침을 너무 많이 읽고 있지 않나요?** 우리 AI 창들은 19일 동안 지침을 **650만 토큰** 다시 읽었어요. 새 창을 열 때마다, 대화를 줄일 때마다요. 그중 **427만 토큰**이 첫 질문 전이었어요(추정, 우리 프로젝트 12개, 10월 29일~11월 16일). 한 프로젝트에서는 `@import` 한 줄이 창마다 46,816 토큰을 불러왔어요. 반으로 줄이고도 규칙 40개를 다 지켰어요.
 
