@@ -2,9 +2,9 @@
 
 🇰🇷 **한국어 안내는 아래 ↓ [한국어로 보기](#한국어)**
 
-**AI coding session heavy before you type a word?** Our AI windows re-read **6.5 million tokens** of instructions in 19 days, at every new session and after every compaction. **4.3 million** of it came before the first question (estimate, our own 12 projects, Oct 29 – Nov 16). In one project a single `@import` line loaded 46,816 tokens per session; we halved it and kept all 40 rules.
+**Is your Claude chat getting heavy?** Replies slow down, usage runs out before the day does. [Context Weigh](https://github.com/vivaminima/context-weigh) shows you how many tokens every new message re-reads. Free.
 
-Measure yours free with [context-file-audit](https://github.com/vivaminima/context-file-audit). All 16 Pro tools in one download: **[Vivaminima Pro - Everything](https://vivastory4.gumroad.com/l/pro-everything?utm_source=github&utm_medium=profile&utm_campaign=pro-everything)** ($49; the 13 sold alone add up to $287).
+Too heavy? **[Context Fold Kit](https://vivastory4.gumroad.com/l/context-fold-kit?utm_source=github&utm_medium=profile&utm_campaign=fold-kit)** ($12) folds it back down without losing your rules. Everything at once: [Pro - Everything](https://vivastory4.gumroad.com/l/pro-everything?utm_source=github&utm_medium=profile&utm_campaign=pro-everything) ($49).
 
 We run a small company where each department is a Claude Code window. These are the tools we wrote after our own windows broke something: a key left in a ZIP, a skill that never loaded, a note that went missing between windows.
 
